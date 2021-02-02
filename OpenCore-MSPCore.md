@@ -1,1 +1,2 @@
-Link to OpenCore website and details about that
+Link to OpenCore website: https://opencores.org/
+Link to openMSP430: https://opencores.org/projects/openmsp430
