@@ -14,9 +14,9 @@
 
 * Characteristics of a HRS: 
   * Detection of failures 
- * Correction of failures 
- * Robustness/Durability of system 
- * Reduction of failures 
+  * Correction of failures 
+  * Robustness/Durability of system 
+  * Reduction of failures 
 
 * Sources of failure: 
 
