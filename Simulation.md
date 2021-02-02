@@ -6,8 +6,10 @@ This will be used with test data as generated in [susft/ams-testbed](https://git
 
 # To do list
 To do list
-- [ ] Formulate algorithm according to conditions and rules
-- [ ] Develop algorithm
+- [X] Make flowchart for high level description
+- [ ] Begin coding from high level description
+- [ ] Finish formulating algorithm according to conditions and rules, checking with wider team
+- [ ] Finish developing algorithm
 - [ ] Test simulation with test data files
 - [ ] Port into embedded python or transfer onto Pi for using with car
 - [ ] Move on to converting to real AMS with C/C++
