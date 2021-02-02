@@ -1,7 +1,3 @@
-# ARM DCLS Manual 
-
- 
-
 ## Intro 
 
 * Dual-redundant Core Lock-step (DCLS) is one of many techniques to enhance the reliability of a Micro Controller Unit (MCU) 
