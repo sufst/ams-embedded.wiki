@@ -1,0 +1,1 @@
+To ensure the AMS is properly implemented, we will develop a fully software implementation of an AMS which will take data from a csv file and then process it according to our AMS algorithm. It will check for all the same conditions that the real AMS will so that we can check what the actions should be.
