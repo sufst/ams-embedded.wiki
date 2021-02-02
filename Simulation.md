@@ -7,7 +7,7 @@ This will be used with test data as generated in [susft/ams-testbed](https://git
 # To do list
 To do list
 - [X] Make flowchart for high level description
-- [ ] Begin coding from high level description
+- [ ] Begin coding from high level description - Week of 2 February
 - [ ] Finish formulating algorithm according to conditions and rules, checking with wider team
 - [ ] Finish developing algorithm
 - [ ] Test simulation with test data files
