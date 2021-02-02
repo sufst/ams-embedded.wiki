@@ -10,4 +10,4 @@ To do list
 - [ ] Develop algorithm
 - [ ] Test simulation with test data files
 - [ ] Port into embedded python or transfer onto Pi for using with car
-- [ ] Finish - move on to converting to real AMS with C/C++
+- [ ] Move on to converting to real AMS with C/C++
