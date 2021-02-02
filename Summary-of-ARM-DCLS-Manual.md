@@ -13,7 +13,7 @@
 ## High Reliability System 
 
 * Characteristics of a HRS: 
-* > Detection of failures 
+* * Detection of failures 
 
 Correction of failures 
 
