@@ -19,16 +19,11 @@
   * Reduction of failures 
 
 * Sources of failure: 
+  * Sudden change in a memory state due to interference from radioactive particles or radiofrequency (RF) waves 
+  * Hardware logic failure. Detected using a scan test 
+  * Software failure due to error in code 
 
-Sudden change in a memory state due to interference from radioactive particles or radiofrequency (RF) waves 
-
-Hardware logic failure. Detected using a scan test 
-
-Software failure due to error in code 
-
- 
-
-DCLS requirements 
+## DCLS requirements 
 
 All registers in the processors should be reset to the same initial state. The Cortex-M33 processor provides RAR (Reset all register) configuration [2] that must be selected before implementation to ensure all registers are properly reset 
 
