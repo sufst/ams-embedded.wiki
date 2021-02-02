@@ -1,3 +1,3 @@
-To ensure the AMS is properly implemented, we will develop a Python simulation of an AMS. It will check for all the same conditions that the real AMS will so that we can check what the actions should be.
+To ensure the AMS is properly implemented, we will develop a Python simulation of an AMS. It will check for all the same conditions that the real AMS will so that we can check what the actions should be (e.g. shut down).
 
 This will be used with test data as generated in [susft/ams-testbed](https://github.com/sufst/ams-testbed) as well as being used with serial connections for real data. This could be done from a Pi or using embedded python (e.g. on adafruit board).
