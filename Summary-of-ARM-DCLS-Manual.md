@@ -13,15 +13,12 @@
 ## High Reliability System 
 
 * Characteristics of a HRS: 
-* * Detection of failures 
+ * Detection of failures 
+ * Correction of failures 
+ * Robustness/Durability of system 
+ * Reduction of failures 
 
-Correction of failures 
-
-Robustness/Durability of system 
-
-Reduction of failures 
-
-Sources of failure: 
+* Sources of failure: 
 
 Sudden change in a memory state due to interference from radioactive particles or radiofrequency (RF) waves 
 
