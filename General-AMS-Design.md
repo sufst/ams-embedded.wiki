@@ -1,1 +1,1 @@
-dfsdf
+![AMS flowchart](https://i.imgur.com/xugiKS8.png)
