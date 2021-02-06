@@ -4,8 +4,6 @@
 * Two Cortex-M33 processor instances that execute identical code in tandem 
 * A mismatch in any output from either core must then be appropriately handled in system logic 
 
- 
-
 ## High Reliability System 
 
 * Characteristics of a HRS: 
