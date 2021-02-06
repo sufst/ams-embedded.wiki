@@ -21,13 +21,13 @@
 
 ## DCLS requirements 
 
-All registers in the processors should be reset to the same initial state. The Cortex-M33 processor provides RAR (Reset all register) configuration [2] that must be selected before implementation to ensure all registers are properly reset 
+* All registers in the processors should be reset to the same initial state. The Cortex-M33 processor provides RAR (Reset all register) configuration [2] that must be selected before implementation to ensure all registers are properly reset 
 
-Common mode failures occur when both processors are performing at the same time. Solution is to  
+* Common mode failures occur when both processors are performing at the same time. Solution is to  
 
-Delay redundant processor by a few clock cycles (shift register) – temporal diversity. Requires re-synchronisation of outputs 
+ * Delay redundant processor by a few clock cycles (shift register) – temporal diversity. Requires re-synchronisation of outputs 
 
-Implement the cores using different hardware design (e.g. different ALU) while keeping same functionality 
+ * Implement the cores using different hardware design (e.g. different ALU) while keeping same functionality 
 
  
 
