@@ -4,6 +4,8 @@ OpenCore website: https://opencores.org/
 
 openMSP430: https://opencores.org/projects/openmsp430
 
+openMSP430 specification: https://opencores.org/websvn/filedetails?repname=openmsp430&path=%2Fopenmsp430%2Ftrunk%2Fdoc%2FopenMSP430.pdf
+
 # Introduction
 
 The OpenCore openMSP430 is a 16-bit microcontroller core synthesizable in verilog.
