@@ -1,6 +1,8 @@
 ![AMS flowchart](https://i.imgur.com/xugiKS8.png)
 
-The flowchart as shown above describes the basic programming flow that will be implementented in the _Accumulator Management System_ (AMS). A simple system that must maintain regulation of cell voltages and total output current. Any major deviation for longer than a given period as per the regulations as shown in the diagram and stated within the regulations page, will lead to the car shutting down immedaitely.
+The flowchart as shown above describes the basic measurement checking data flow that will be implementented in the _Accumulator Management System_ (AMS). A simple system that must maintain regulation of cell voltages and total output current. Any major deviation for longer than a given period as per the regulations as shown in the diagram and stated within the regulations page, will lead to the car shutting down immediately.
+
+After voltage, temperature and current measurements, the system must also maintain the total output power of the _Accumulator_ via some control of a resistive element to limit the output current of the accumulator. By doing this, the system maintains the regulation of 80kW and ensuring system safety as all wire specs will match this 80kW threshold. This implementation will require knowledge of motor(s) power requirements and hence as power draw increases measurement should be maintained also to ensure Accumulator discharge does not overload the motor and also to not drain the Accumulator rapidly. If there are regenerative braking capabilities on the EV, then this should also be monitored to ensure correct recharge of the accumulator occurs.
 
 The AMS design has been focussed on using a dual-core lockstep (DCLS) design ensuring no faults such as Stuck-At faults or Seismic Event Upset (SEUs) will affect the design or any alternative implementations (e.g. using a microcontroller).
 
