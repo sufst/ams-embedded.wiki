@@ -38,7 +38,7 @@
 * Single clock source CLKIN for all internal logic 
 
 * nPORESET and nSYSRESET, used for power-on reset (cold reset) and system reset (warm reset) respectively.  
-{{{Reboots can be either cold (alternatively known as hard), in which the power to the system is physically turned off and back on again causing an initial boot of the machine, or warm (or soft) in which the system restarts without the need to interrupt the power.}}} 
+Note: Reboots can be either cold (alternatively known as hard), in which the power to the system is physically turned off and back on again causing an initial boot of the machine, or warm (or soft) in which the system restarts without the need to interrupt the power.
 
  
 
