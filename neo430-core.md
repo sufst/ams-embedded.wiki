@@ -58,6 +58,18 @@ The status register represents the ALU status flags as well as the CPU control f
 
 ## Memory
 
+* I/O signals
+  * clk_i -> global clock [INPUT]
+  * rden_i -> read enable [INPUT]
+  * wren_i -> 2-bit write enable (enable writing to low and high bytes) [INPUT]
+  * addr_i -> addrss [INPUT]
+  * data_i -> data in [INPUT]
+  * data_o -> data out [OUTPUT]
+
+The data memory (RAM) is located at 0xC000 in the address space – a fixed location. Size of the RAM can be configured using the DMEM_SIZE constant in the processor top entity but must not exceed 12kB. This size can be obtained by reading a CPUID register from the SYSCONFIG module. The first 8 bytes of the RAM are used for storing interrupt vectors and cannot be accessed by the proggram. 
+
+The data width of the RAM is 16-bit with the address referring to each 16-bit word. The 2-bit write enable signal allows the program to write to a single byte as each write enable bit allows writing to either the low or high byte of a word. 
+
 ## IO Wishbone
 
 ## Bootloader ROM
